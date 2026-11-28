@@ -1,0 +1,30 @@
+SAP OCOSINGO - CONTROL DE CAMBIOS DE LA APP 4.1.0
+
+Basado en: SAP_Ocosingo_Flutter_v4_Icono_Claro.zip
+
+ARCHIVOS MODIFICADOS (12)
+ - lib/controladores/controlador_app.dart
+ - lib/servicios/servicio_almacenamiento.dart
+ - lib/servicios/servicio_api.dart
+ - lib/servicios/servicio_local.dart
+ - lib/vistas/autenticacion/activar_cuenta.dart
+ - lib/vistas/autenticacion/configurar_servidor.dart
+ - lib/vistas/autenticacion/iniciar_sesion.dart
+ - lib/vistas/clientes/perfil_cliente.dart
+ - lib/vistas/principal/navegacion_cliente.dart
+ - lib/vistas/reportes/crear_reporte.dart
+ - lib/widgets/mapa_ocosingo.dart
+ - pubspec.yaml
+
+ARCHIVOS CREADOS (6)
+ - INSTALACION_Y_APK.md
+ - PROPUESTA_LIMPIEZA_PENDIENTE.md
+ - lib/servicios/servicio_fotos.dart
+ - lib/vistas/autenticacion/recuperar_contrasena.dart
+ - lib/vistas/principal/estado_sincronizacion.dart
+ - test/configuracion_test.dart
+
+ARCHIVOS ORIGINALES ELIMINADOS (0)
+(ninguno)
+
+IMPORTANTE: La confirmación de eliminación está pendiente.
